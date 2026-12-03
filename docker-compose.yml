@@ -1,0 +1,8 @@
+services:
+  app:
+    image: pzzt/atrium:cb0a8c7
+    ports:
+      - "80"
+    volumes:
+      - ./app-data:/data
+    restart: unless-stopped
